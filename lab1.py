@@ -78,7 +78,7 @@ def attendance_agent(query):
         return "Query not understood."
 
 # Testing hello op
-print(attendance_agent("present students"))
+print(attendance_agent("present teachers "))
 print(attendance_agent("absent students"))
 print(attendance_agent("attendance of Alice"))
 
